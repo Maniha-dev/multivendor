@@ -13,14 +13,14 @@ const Signup = () => {
     const handleSubmit = () =>{
         console.log("fffff");
     };
-// ---------------------------------------------------------------------------
+// --------------------------------------------------------------------------
     const handleFileInputChange = (e) => {
     const file = e.target.files[0];
     setAvatar(file);
     
   };
 
-
+// ---------------------------------------------------------------------------
     return (
     <div className="min-h-screen bg-gray-50 flex flex-col justify-center py-12 sm:px-6 lg:px-8">
       <div className='sm:mx-auto sm:w-full sm:max-w-md'>
@@ -30,7 +30,7 @@ const Signup = () => {
       </div>
       <div className="mt-8 sm:mx-auto sm:w-full sm:max-w-md">
         <div className="bg-white py-8 px-4 shadow sm:rounded-lg sm:px-10">
-          <form className="space-y-6">
+          <form onSubmit={handleSubmit} className="space-y-6">
             <div>
               <label htmlFor="email" className='block text-sm font-medium text-gray-700'>
                 Full Name
@@ -132,7 +132,7 @@ const Signup = () => {
               </div>
             </div>
             <div>
-                <button
+                <button 
                 type="submit"
                 className="group relative w-full h-[40px] flex justify-center py-2 px-4 border border-transparent text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700"
               >Submit</button>
